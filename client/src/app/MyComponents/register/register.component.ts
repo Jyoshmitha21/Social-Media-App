@@ -28,7 +28,7 @@ export class RegisterComponent {
   }
 
   onSubmit(details: { firstname: string, lastname: string, username: string, email: string, password: string }): void {
-    this.http.post('http://localhost:5100/register', details)
+    this.http.post('https://social-media-app-1-backend.onrender.com/register', details)
       .subscribe(
         (res: any) => {
           if (res.message === 'Successfully Registered') {
