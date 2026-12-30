@@ -25,7 +25,7 @@ export class LoginComponent {
   }
 
   onSubmit(details = { email: String, password: String }): void {
-    this.http.post('http://localhost:5100/login', details).subscribe(
+    this.http.post('https://social-media-app-1-backend.onrender.com/login', details).subscribe(
       (response: any) => {
         if(response && response.user){
           localStorage.setItem('userId',response.user._id)
