@@ -1,6 +1,6 @@
 const mongoose = require("mongoose");
 // Middleware
-const db = 'mongodb+srv://social-media:social-media@social-media.fthgzkv.mongodb.net/?retryWrites=true&w=majority'
+const db = 'mongodb+srv://jyoshmithakondisetty21_db_user:jyoshi@cluster0.ic1zjwr.mongodb.net/?retryWrites=true&w=majority'
 // Connect to MongoDB using the connection string
 mongoose.connect(db, {
   useNewUrlParser: true,
